@@ -12,6 +12,13 @@ The mod is available for **Minecraft 1.21.1 on NeoForge** and also supports
 ![Available for NeoForge](https://img.shields.io/badge/Available%20for-NeoForge-f16436?style=for-the-badge)
 ![Available for Forge](https://img.shields.io/badge/Available%20for-Forge-f16436?style=for-the-badge)
 
+## Start here
+
+- Browse the [documentation index](docs/README.md) for development and topic guides.
+- Players can start with the [installation guide](#installation-guide) and [gameplay overview](#gameplay).
+- Pack authors can browse [configuration and data pack guides](docs/面向整合包作者/).
+- Mod developers can use the [API guide](docs/面向模组开发者/接口用法.md) and [developer setup](#developer-setup).
+
 ## Installation Guide
 
 Download the file that matches your Minecraft version and mod loader. Use the **NeoForge**
@@ -71,6 +78,10 @@ JiJ. It checks the authoritative NeoForge mod-file path and explicit JVM injecti
 without scanning arbitrary files or processes. Public builds use a reflection bridge and
 therefore remain compilable without access to the private repository; sponsor builds fail
 their Gradle validation or runtime authorization if the private JiJ is missing.
+
+## Developer setup
+
+This checkout targets Minecraft 1.21.1, NeoForge 21.1.x and JDK 21. Use the Gradle wrapper from the repository root. On Windows, run `.\gradlew.bat build` or `.\gradlew.bat test`. On Linux or macOS, use `./gradlew build` or `./gradlew test`. See [repository conventions](AGENTS.md) for source layout and API changes.
 
 ## License
 
